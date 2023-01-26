@@ -10,6 +10,10 @@ Linear programming is an optimization technique, to choose the best numbers (ie:
 In computer science, Linear programming is implemented by many different libraries. We will need to decide which Linear programming libraries to support. This project will be a utility library, not a program. The purpose of the library will be to process a linear programming problem definition, and produce (probably) Latex output. Latex output will be of a dialect that is Mathjax compatible. ]: #
 
 ## 1.2 Intended Audience
+[Development for design spec
+ 1 developer project in theory
+for open source developers to learn as well]: #
+This software will best serve developers. This will likely be a single developer project, but open source developers can benefit from the document as well.
 
 ## 1.3 Intended Use
 
