@@ -16,6 +16,8 @@ for open source developers to learn as well]: #
 This document will best serve developers. This will likely be a single developer project, but open source developers can benefit from the document as well.
 
 ## 1.3 Intended Use
+[for data scientist, researchers, academics, software developers who already have a linear programming optimization, that this program can help them document, especially if writing a formal paper]: #
+This software will best serve professionals, such as scientists, researchers, academics, and software developers, who already have a linear programming optimization that needs to be documented, especially if writing a formal paper.
 
 ## 1.4 Product Scope
 
