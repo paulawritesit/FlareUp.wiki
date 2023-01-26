@@ -13,7 +13,7 @@ In computer science, Linear programming is implemented by many different librari
 [Development for design spec
  1 developer project in theory
 for open source developers to learn as well]: #
-This software will best serve developers. This will likely be a single developer project, but open source developers can benefit from the document as well.
+This document will best serve developers. This will likely be a single developer project, but open source developers can benefit from the document as well.
 
 ## 1.3 Intended Use
 
