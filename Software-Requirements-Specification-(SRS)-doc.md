@@ -48,14 +48,28 @@ Out of scope:
 
 ## 2.1 User Needs
 [Take an existing LP definition, modifying it as little as possible, and producing math content to paper quality, that can be edited later on.]: #
+The ability to take an existing LP definition, modifying it as little as possible, and producing math content to academic paper quality, that can be edited as required.
 
 ## 2.2 Assumptions and Dependencies
 [Assumptions - LP problem definition syntactically correct that the LP problem definition already makes correct use of the targeted library. Dependencies - modern version of python3]: #
+Assumptions: 
+* LP problem definition is syntactically correct in that the LP problem definition already makes correct use of the targeted library. 
+
+Dependencies:
+* A modern version of python3.
 
 # 3. System Features and Requirements
 
 ## 3.1 Functional Requirements
-[The program will use monkey patching to intercept library function calls to supported LP libraries. The program will generate math content for: constraints, bounds, variable integralality, variable names (where they exist), optimization objectives, optimization direction, and matrix dimensions.]: #
+[The program will use monkey patching to intercept library function calls to supported LP libraries. The program will generate math content for: constraints, bounds, variable integrality, variable names (where they exist), optimization objectives, optimization direction, and matrix dimensions.]: #
+The program will use monkey patching to intercept library function calls to supported LP libraries. The program will generate math content for the following: 
+* constraints 
+* bounds 
+* variable integrality 
+* variable names (where they exist) 
+* optimization objectives 
+* optimization direction
+* matrix dimensions
 
 ## 3.2 External Interface Requirements
 [TO BE NUMBERED program must support the SCIPY.optimize.linprog function signature. The program must support the linprog.milp function signature. The program must support the glpk library signatures. The binding library used for GLPK to python will be SWIGLPK. Input perameters will be in the form of command line arguments. Command line arguments must include: path to source file to parse. Output will be to STDOUT.]: #
