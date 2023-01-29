@@ -20,21 +20,34 @@ This document will best serve developers. This will likely be a single developer
 This software will best serve professionals, such as scientists, researchers, academics, and software developers, who already have a linear programming optimization that needs to be documented, especially if writing a formal paper.
 
 ## 1.4 Product Scope
+[In scope - take a code rep of a linear programming system and going to generate latex output. will be a console app. Out of scope - a full post script content. PDF generation. user interface. LP validation. Direct mathjax integration. The program will not evaluate or solve LP problems. The problem will not call into supported LP libraries.]: #
+In scope:
+* Product will take a code representative of LP system and generate Latex output.
+* Product will be a console application.
+Out of scope:
+* Full post script content
 
 ## 1.5 Definitions and Acronyms
+[LP - linear programming: a class of optimization algorythym used to solve linear algabra problems. MILP - mixed integer linear programing: linear programming where some or all elements are integral instead of continuous. GLPK - GNU linear prgramming kit - a open source LP library. SWIG - simplified wrapper and interface generator - the FFI library used by SWIGLPK. FFI - Foreign Function Interface - a way to bind a library from one language to another]: #
 
-# 2. Overall Description
+# 2. Overall Description 
 
 ## 2.1 User Needs
+[Take an existing LP definition, modifying it as little as possible, and producing math content to paper quality, that can be edited later on.]: #
 
 ## 2.2 Assumptions and Dependencies
+[Assumptions - LP problem definition syntactically correct that the LP problem definition already makes correct use of the targeted library. Dependencies - modern version of python3]: #
 
 # 3. System Features and Requirements
 
 ## 3.1 Functional Requirements
+[The program will use monkey patching to intercept library function calls to supported LP libraries. The program will generate math content for: constraints, bounds, variable integralality, variable names (where they exist), optimization objectives, optimization direction, and matrix dimensions.]: #
 
 ## 3.2 External Interface Requirements
+[TO BE NUMBERED program must support the SCIPY.optimize.linprog function signature. The program must support the linprog.milp function signature. The program must support the glpk library signatures. The binding library used for GLPK to python will be SWIGLPK. Input perameters will be in the form of command line arguments. Command line arguments must include: path to source file to parse. Output will be to STDOUT.]: #
 
 ## 3.3 System Features
+Not applicable. No intra or inter system dependencies
 
 ## 3.4 Nonfunctional Requirements
+Not applicable. Performance concerns are expected to be trivial.
