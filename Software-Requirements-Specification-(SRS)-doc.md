@@ -24,12 +24,26 @@ This software will best serve professionals, such as scientists, researchers, ac
 In scope:
 * Product will take a code representative of LP system and generate Latex output.
 * Product will be a console application.
+
 Out of scope:
-* Full post script content
+* Full post script content.
+* PDF generation.
+* User interface.
+* LP validation.
+* Direct Mathjax integration.
+* Evaluation and solving of LP problems.
+* Problems will not call into supported LP libraries.
+
 
 ## 1.5 Definitions and Acronyms
-[LP - linear programming: a class of optimization algorythym used to solve linear algabra problems. MILP - mixed integer linear programing: linear programming where some or all elements are integral instead of continuous. GLPK - GNU linear prgramming kit - a open source LP library. SWIG - simplified wrapper and interface generator - the FFI library used by SWIGLPK. FFI - Foreign Function Interface - a way to bind a library from one language to another]: #
+[LP - linear programming: a class of optimization algorithm used to solve linear algebra problems. MILP - mixed integer linear programming: linear programming where some or all elements are integral instead of continuous. GLPK - GNU linear prgramming kit - an open source LP library. SWIG - simplified wrapper and interface generator - the FFI library used by SWIGLPK. FFI - Foreign Function Interface - a way to bind a library from one language to another]: #
+* LP - Linear Programming: a class of optimization algorithm used to solve linear algebra problems.
+* MILP - Mixed Integer Linear Programming: linear programming wherein some or all elements are integral instead of continuous.
+* GLPK - GNU Linear Programming Kit: An open source LP library.
+* FFI - Foreign Function Interface: a way to bind a library from one language to another.
+* SWIG - Simplified Wrapper and Interface Generator: the FFI library used by SWIGLPK.
 
+ 
 # 2. Overall Description 
 
 ## 2.1 User Needs
