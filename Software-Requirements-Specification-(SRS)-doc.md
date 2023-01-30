@@ -73,9 +73,16 @@ The program will use monkey patching to intercept library function calls to supp
 
 ## 3.2 External Interface Requirements
 [TO BE NUMBERED program must support the SCIPY.optimize.linprog function signature. The program must support the linprog.milp function signature. The program must support the glpk library signatures. The binding library used for GLPK to python will be SWIGLPK. Input perameters will be in the form of command line arguments. Command line arguments must include: path to source file to parse. Output will be to STDOUT.]: #
+1. The program must support the SCIPY.optimize.linprog function signature. 
+2. The program must support the linprog.milp function signature. 
+3. The program must support the glpk library signatures. 
+4. The binding library used for GLPK to python will be SWIGLPK. 
+5. Input parameters will be in the form of command line arguments. 
+6. Command line arguments must include: path to source file to parse. 
+7. Output will be to STDOUT.
 
 ## 3.3 System Features
-Not applicable. No intra or inter system dependencies
+Not applicable. No intra or inter system dependencies.
 
 ## 3.4 Nonfunctional Requirements
 Not applicable. Performance concerns are expected to be trivial.
