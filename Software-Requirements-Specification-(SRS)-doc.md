@@ -37,7 +37,7 @@ Out of scope:
 
 ## 1.5 Definitions and Acronyms
 [LP - linear programming: a class of optimization algorithm used to solve linear algebra problems. MILP - mixed integer linear programming: linear programming where some or all elements are integral instead of continuous. GLPK - GNU linear prgramming kit - an open source LP library. SWIG - simplified wrapper and interface generator - the FFI library used by SWIGLPK. FFI - Foreign Function Interface - a way to bind a library from one language to another]: #
-* LP - Linear Programming: a class of optimization algorithm used to solve linear algebra problems.
+* [LP - Linear Programming](https://en.wikipedia.org/wiki/Linear_programming): a class of optimization algorithm used to solve linear algebra problems.
 * MILP - Mixed Integer Linear Programming: linear programming wherein some or all elements are integral instead of continuous.
 * GLPK - GNU Linear Programming Kit: An open source LP library.
 * FFI - Foreign Function Interface: a way to bind a library from one language to another.
