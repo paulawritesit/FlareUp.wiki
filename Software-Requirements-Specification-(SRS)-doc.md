@@ -40,7 +40,7 @@ Out of scope:
 * [LP - Linear Programming](https://en.wikipedia.org/wiki/Linear_programming): a class of optimization algorithm used to solve linear algebra problems.
 * [MILP - Mixed Integer Linear Programming](https://en.wikipedia.org/wiki/Integer_programming): linear programming wherein some or all elements are integral instead of continuous.
 * [GLPK - GNU Linear Programming Kit](https://www.gnu.org/software/glpk/): An open source LP library.
-* FFI - Foreign Function Interface: a way to bind a library from one language to another.
+* [FFI - Foreign Function Interface](https://en.wikipedia.org/wiki/Foreign_function_interface): a way to bind a library from one language to another.
 * SWIG - Simplified Wrapper and Interface Generator: the FFI library used by SWIGLPK.
 
  
