@@ -4,8 +4,8 @@
 
 This project will be a utility library. The purpose of the library will be to process a linear programming problem definition, and produce Latex output. Latex output will be of a dialect that is [Mathjax](https://www.mathjax.org/) compatible.
 
-[Tex (commonly Latex) is used for mathematical formulae in scientific papers
-many technologies surrounding Latex that are used to render math content, such as mathjax, which takes Latex formulated formulas and renders them for the internet. 
+[Tex (commonly Latex) is used for mathematical formulae in scientific papers.
+Many technologies surrounding Latex that are used to render math content, such as mathjax, which takes Latex formulated formulas and renders them for the internet. 
 Linear programming is an optimization technique, to choose the best numbers (ie: determining the best allocation of resources in a budget)
 In computer science, Linear programming is implemented by many different libraries. We will need to decide which Linear programming libraries to support. This project will be a utility library, not a program. The purpose of the library will be to process a linear programming problem definition, and produce (probably) Latex output. Latex output will be of a dialect that is Mathjax compatible. ]: #
 
